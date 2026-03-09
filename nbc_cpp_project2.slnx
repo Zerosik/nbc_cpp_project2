@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="nbc_cpp_project2/nbc_cpp_project2.vcxproj" Id="980de02d-4957-4207-9351-1506635081fb" />
+</Solution>
